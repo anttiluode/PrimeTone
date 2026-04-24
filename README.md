@@ -1,5 +1,7 @@
 # Prime Tone VST3
 
+![PrimeTone](PrimeTone.png)
+
 **PerceptionLab / Antti Luode & Claude (Anthropic)**
 
 A polyphonic synthesizer where timbre is controlled by the Riemann zeta
