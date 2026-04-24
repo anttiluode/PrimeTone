@@ -1,0 +1,48 @@
+{
+  "Name": "Prime Tone",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "yourcompany",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB50524D45546F6E65",
+      "Category": "Audio Module Class",
+      "Name": "Prime Tone",
+      "Vendor": "yourcompany",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD50524D45546F6E65",
+      "Category": "Component Controller Class",
+      "Name": "Prime Tone",
+      "Vendor": "yourcompany",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
