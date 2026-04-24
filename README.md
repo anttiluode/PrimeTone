@@ -1,6 +1,6 @@
 # Prime Tone VST3
 
-![PrimeTone](PrimeTone.png)
+![PrimeTone](primetone.png)
 
 **PerceptionLab / Antti Luode & Claude (Anthropic)**
 
